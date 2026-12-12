@@ -1,0 +1,17 @@
+############ Conventional method ##############
+output pixels matched: 1024 / 1024
+array passes: 72, weight loads: 36
+cycles: array (weight load + passes) 82944, total (incl. activation load and SFU) 113192
+############ Differential method ##############
+output pixels matched: 1024 / 1024
+array passes: 45, weight loads: 9
+cycles: array (weight load + passes) 51057, total (incl. activation load and SFU) 74186
+############ Conventional vs. differential (4 frames) ##############
+array passes :     72 ->     45
+weight loads :     36 ->      9
+array cycles :  82944 ->  51057
+total cycles : 113192 ->  74186
+Data matched: Y0..Y3 of both methods match the expected files
+############ No error detected ##############
+########### Project Completed !! ############
+../verilog/core_tb.v:469: $finish called at 187424000 (1ps)

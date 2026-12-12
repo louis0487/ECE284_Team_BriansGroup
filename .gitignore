@@ -1,5 +1,8 @@
 *.vcd
-.DS_Store
+*.out
+a.out
+*.fst
 __pycache__/
-db/
+.ipynb_checkpoints/
 incremental_db/
+db/
